@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/galaxy.svg" width="100%" alt="A rotating spiral galaxy drawn in ASCII characters" />
+  <img src="./galaxy.svg" width="100%" alt="A rotating spiral galaxy drawn in ASCII characters" />
 </p>
 
 <p align="center">
